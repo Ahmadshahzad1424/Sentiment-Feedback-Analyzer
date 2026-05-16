@@ -1,0 +1,7 @@
+pandas
+numpy
+vaderSentiment
+fastapi
+uvicorn
+python-multipart
+jinja2
